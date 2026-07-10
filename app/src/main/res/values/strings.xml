@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">蓝牙音频广播</string>
+    <string name="title_devices">设备</string>
+    <string name="title_broadcast">广播</string>
+
+    <string name="action_scan">扫描设备</string>
+    <string name="action_play">播放</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_stop">停止广播</string>
+    <string name="action_select">加入广播</string>
+
+    <string name="category_a2dp">A2DP 音频设备</string>
+    <string name="category_headset">蓝牙耳机</string>
+    <string name="category_other">其他设备</string>
+    <string name="category_paired">已配对</string>
+
+    <string name="state_connected">已连接</string>
+    <string name="state_disconnected">未连接</string>
+    <string name="state_connecting">连接中…</string>
+
+    <string name="volume">音量</string>
+    <string name="delay_ms">延时(ms)</string>
+
+    <string name="broadcast_active">广播进行中</string>
+    <string name="broadcast_idle">未在广播</string>
+
+    <string name="notif_title">蓝牙音频广播</string>
+    <string name="notif_text_active">正在向 %1$d 个设备广播</string>
+    <string name="notif_text_idle">已就绪</string>
+
+    <string name="prompt_enable_bluetooth">请先开启蓝牙</string>
+    <string name="prompt_grant_permissions">需要授予蓝牙/录音/通知权限</string>
+    <string name="prompt_capture_permission">需要授予屏幕录制权限以抓取系统音频</string>
+    <string name="prompt_no_devices">尚未选择任何广播设备</string>
+
+    <string name="toast_legacy_mode">当前 Android 版本不支持多路蓝牙音频路由，已回退到单设备模式</string>
+
+    <string name="channel_broadcast">广播服务</string>
+    <string name="channel_broadcast_desc">音频广播前台服务通知</string>
+</resources>

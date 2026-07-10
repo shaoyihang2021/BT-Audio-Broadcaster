@@ -1,0 +1,15 @@
+# Gradle 构建产物（纯生成物，不进 git）
+.gradle/
+build/
+app/build/
+**/build/
+
+# IDE 文件
+.idea/
+*.iml
+.localHistory/
+.DS_Store
+
+# 临时文件
+*.log
+*.tmp

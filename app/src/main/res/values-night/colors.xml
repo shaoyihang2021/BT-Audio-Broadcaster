@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_primary">#42A5F5</color>
+    <color name="md_primary_dark">#1565C0</color>
+    <color name="md_secondary">#4DD0E1</color>
+    <color name="md_surface">#1E1E1E</color>
+    <color name="md_background">#121212</color>
+
+    <color name="status_connected">#66BB6A</color>
+    <color name="status_disconnected">#757575</color>
+    <color name="status_connecting">#FFB74D</color>
+
+    <color name="chip_a2dp">#1A237E</color>
+    <color name="chip_headset">#4A148C</color>
+    <color name="chip_other">#263238</color>
+    <color name="chip_selected">#1B5E20</color>
+
+    <!-- 语义化文字颜色（深色模式） -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_tertiary">#90A4AE</color>
+    <color name="text_hint">#78909C</color>
+
+    <!-- 语义化背景颜色 -->
+    <color name="bg_legacy_tip">#3E2723</color>
+    <color name="text_legacy_tip">#FFB74D</color>
+
+    <!-- Chip 文字颜色 -->
+    <color name="chip_text_a2dp">#90CAF9</color>
+    <color name="chip_text_headset">#F48FB1</color>
+    <color name="chip_text_other">#B0BEC5</color>
+</resources>
